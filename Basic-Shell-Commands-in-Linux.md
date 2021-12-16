@@ -20,8 +20,8 @@ A shell script comprises following elements –
 * Control flow – if..then..else, case and shell loops etc.
 
 1). Basic Terminal Navigation Commands: 
-* ## ls : To get the list of all the files or folders.
-* ## ls -l: Optional flags are added to ls to modify default behavior, listing contents in extended form -l is used for “long” output
+*  ls : To get the list of all the files or folders.
+*  ls -l: Optional flags are added to ls to modify default behavior, listing contents in extended form -l is used for “long” output
 * ## ls -a: Lists of all files including the hidden files, add -a  flag 
 * ## cd: Used to change the directory.
 * ## du: Show disk usage.
