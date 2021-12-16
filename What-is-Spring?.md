@@ -1,2 +1,2 @@
 # What is a spring answer?
-## Answer: Spring is an open source development framework for enterprise Java. The core features of the Spring Framework can be used in developing any Java application, but there are extensions for building web applications on top of the Java EE platform. ... Spring is a good framework for web development.
+  Answer: Spring is an open source development framework for enterprise Java. The core features of the Spring Framework can be used in developing any Java application, but there are extensions for building web applications on top of the Java EE platform. ... Spring is a good framework for web development.
